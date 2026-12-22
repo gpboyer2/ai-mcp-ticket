@@ -4,7 +4,7 @@
 
 单进程、单文件 SQLite，无 Docker、无 Postgres、无构建步骤。`npm start` 就有看板 + REST + MCP 三套接口，人和 AI 读写同一份数据。
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D22-brightgreen)](https://nodejs.org)
 [![MCP](https://img.shields.io/badge/MCP-10%20tools-blueviolet)](docs/CONTRACT.md)
 [![tests](https://img.shields.io/badge/tests-85%20passing-success)](#测试)
@@ -286,4 +286,4 @@ plain-text  content-negotiation  no-build  self-hosted
 
 ## License
 
-[MIT](LICENSE) —— 随便用、随便改、随便商用，保留版权声明即可。
+[MITNC-1.0](LICENSE) —— 保留 MIT 的宽松条款，禁止 Anthropic 及其关联方使用；详见 [LICENSE](LICENSE)。
